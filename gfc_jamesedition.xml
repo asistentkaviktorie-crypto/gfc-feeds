@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jamesedition_feed version="3.9">
+<agents>
+<agent reference="ag-gfc">
+<first_name>Viktoria</first_name>
+<last_name>Kostebelová</last_name>
+<email>greenfuturecapitalproperties@gmail.com</email>
+<language_codes>eng,rus,ces</language_codes>
+</agent>
+</agents>
+<adverts>
+<advert reference="GFC-CAPRI" category="real estate">
+<type>sale</type>
+<price currency="EUR" vat_included="no">450000</price>
+<price_on_request>no</price_on_request>
+<property_type>Apartment</property_type>
+<title>Capri by Kronos Homes, Estepona – new 2- and 3-bedroom apartments and penthouses</title>
+<description>Capri is a new Kronos Homes development in Estepona (La Resina), on the New Golden Mile, by the River Guadalmansa, with views of the Mediterranean; architecture by TAU 2000 (Óscar Puga). Phase 3 is on sale: 2- and 3-bedroom apartments and penthouses, each with 2 bathrooms, from €449,000 to €774,000 + VAT, 101–152 m² built including common areas, terraces of 15–146 m². Ground-floor homes have private gardens and penthouses have solariums; every home comes with a parking space. One Phase 2 apartment remains available at €619,000 + VAT. Completion according to the developer: phase 1 – Q4 2026, phase 2 – Q1 2027, phase 3 – Q3 2029.
+
+Online video viewings and full purchase support are available.
+Price negotiable.</description>
+<completion_status>off_plan</completion_status>
+<location>
+<country>ES</country>
+<region>Andalusia</region>
+<city>Estepona</city>
+</location>
+<bedrooms>2</bedrooms>
+<bathrooms>2</bathrooms>
+<living_area unit="sqm">101</living_area>
+<amenities>
+<sea_view>yes</sea_view>
+<terrace>yes</terrace>
+<garden>yes</garden>
+<pool>yes</pool>
+<sauna>yes</sauna>
+<fitness_center_gym>yes</fitness_center_gym>
+<air_conditioning>yes</air_conditioning>
+<gated_community>yes</gated_community>
+</amenities>
+<media>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/01.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/02.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/03.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/04.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/05.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/06.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/07.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/08.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/09.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/10.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/11.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/12.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/13.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/14.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/15.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/16.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/17.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/18.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/19.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/20.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/21.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-CAPRI/22.jpg</image_url></image>
+</media>
+<agent_reference>ag-gfc</agent_reference>
+</advert>
+<advert reference="GFC-KOVE" category="real estate">
+<type>sale</type>
+<price currency="EUR" vat_included="no">450000</price>
+<price_on_request>no</price_on_request>
+<property_type>Apartment</property_type>
+<title>The Kove Phase II by Kronos Homes, Mijas – new 2- and 3-bedroom apartments from €410,000</title>
+<description>The Kove Phase II by Kronos Homes in Mijas. 2- and 3-bedroom apartments from €410,000 + VAT (unit 04-02-BJ-A: 2 bedrooms, 2 bathrooms, 95.16 m² built including common areas, 28.80 m² terrace; a parking space is included). Prices are net and do not include VAT (price list v6, 16.11.2026).
+
+Online video viewings and full purchase support are available.
+Price negotiable.</description>
+<completion_status>off_plan</completion_status>
+<location>
+<country>ES</country>
+<region>Andalusia</region>
+<city>Mijas</city>
+</location>
+<bedrooms>2</bedrooms>
+<bathrooms>2</bathrooms>
+<living_area unit="sqm">95</living_area>
+<amenities>
+<terrace>yes</terrace>
+</amenities>
+<media>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-KOVE/01.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-KOVE/02.jpg</image_url></image>
+</media>
+<agent_reference>ag-gfc</agent_reference>
+</advert>
+<advert reference="GFC-PALMS" category="real estate">
+<type>sale</type>
+<price currency="EUR" vat_included="no">450000</price>
+<price_on_request>no</price_on_request>
+<property_type>Apartment</property_type>
+<title>The Palms at Estepona – new 1- to 4-bedroom apartments from €434,000</title>
+<description>The Palms at Estepona is a new development of 78 apartments with 1, 2, 3 and 4 bedrooms, at Av. Bernardo de Gálvez, 29680 Estepona. Homes from €434,000 + VAT (apartment 5: 1 bedroom, 55.23 m² indoor / 66.89 m² built including common areas, 24.60 m² terrace; one parking space and one storage room are included). Shared facilities described in the dossier include an outdoor salt-water pool, an indoor pool, a spa, a gym and a coworking space. Prices are net and do not include VAT (price list Rev.7, Nov-2026).
+
+Online video viewings and full purchase support are available.
+Price negotiable.</description>
+<completion_status>off_plan</completion_status>
+<location>
+<country>ES</country>
+<region>Andalusia</region>
+<city>Estepona</city>
+<address>Av. Bernardo de Gálvez</address>
+</location>
+<bedrooms>1</bedrooms>
+<living_area unit="sqm">67</living_area>
+<amenities>
+<terrace>yes</terrace>
+<pool>yes</pool>
+<indoor_pool>yes</indoor_pool>
+<fitness_center_gym>yes</fitness_center_gym>
+</amenities>
+<media>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/01.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/02.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/03.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/04.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/05.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/06.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/07.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/08.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/09.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/10.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/11.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMS/12.jpg</image_url></image>
+</media>
+<agent_reference>ag-gfc</agent_reference>
+</advert>
+<advert reference="GFC-SANLORENZO" category="real estate">
+<type>sale</type>
+<price currency="EUR" vat_included="no">699000</price>
+<price_on_request>no</price_on_request>
+<property_type>Apartment</property_type>
+<title>San Lorenzo 52, Estepona – new 2-bedroom apartments from €699,000</title>
+<description>San Lorenzo 52 is a boutique building of four homes by Bergami Inversiones, on Avenida San Lorenzo in the centre of Estepona, next to the Town Hall. Three 2-bedroom apartments remain available, from €699,000 + VAT (78.43 m² built / 60.40 m² usable indoor; terraces of 16.11 m² or 7.17 m²). The penthouse is sold. Homes include a fitted kitchen with oven, induction hob, extractor, washing machine, dishwasher and fridge. Prices are net and do not include VAT (price list Rev.1, Nov-2026).
+
+Online video viewings and full purchase support are available.</description>
+<completion_status>off_plan</completion_status>
+<location>
+<country>ES</country>
+<region>Andalusia</region>
+<city>Estepona</city>
+<address>Avenida San Lorenzo</address>
+</location>
+<bedrooms>2</bedrooms>
+<living_area unit="sqm">78</living_area>
+<amenities>
+<terrace>yes</terrace>
+</amenities>
+<media>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-SANLORENZO/01.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-SANLORENZO/02.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-SANLORENZO/03.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-SANLORENZO/04.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-SANLORENZO/05.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-SANLORENZO/06.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-SANLORENZO/07.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-SANLORENZO/08.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-SANLORENZO/09.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-SANLORENZO/10.jpg</image_url></image>
+</media>
+<agent_reference>ag-gfc</agent_reference>
+</advert>
+<advert reference="GFC-PALMRES" category="real estate">
+<type>sale</type>
+<price currency="EUR" vat_included="no">839000</price>
+<price_on_request>no</price_on_request>
+<property_type>Apartment</property_type>
+<title>Palm Residences, Estepona – new 2- and 3-bedroom apartments from €839,000</title>
+<description>Palm Residences is a boutique collection of 36 apartments on the New Golden Mile in Estepona. 2- and 3-bedroom homes from €839,000 + VAT (apartment 35, block 6, 2nd floor door A: 3 bedrooms, 95.24 m² usable indoor, 86.41 m² terrace, two parking spaces and two storage rooms; this unit has no private pool or solarium). Shared facilities described in the dossier include a communal outdoor pool, an indoor heated spa, a gym, a co-working space and a pétanque area. Prices are net and do not include VAT (price list Rev.4, Nov-2026).
+
+Online video viewings and full purchase support are available.</description>
+<completion_status>off_plan</completion_status>
+<location>
+<country>ES</country>
+<region>Andalusia</region>
+<city>Estepona</city>
+</location>
+<bedrooms>3</bedrooms>
+<living_area unit="sqm">95</living_area>
+<amenities>
+<terrace>yes</terrace>
+<pool>yes</pool>
+<fitness_center_gym>yes</fitness_center_gym>
+</amenities>
+<media>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/01.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/02.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/03.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/04.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/05.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/06.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/07.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/08.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/09.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/10.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/11.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-PALMRES/12.jpg</image_url></image>
+</media>
+<agent_reference>ag-gfc</agent_reference>
+</advert>
+<advert reference="GFC-ADEL" category="real estate">
+<type>sale</type>
+<price currency="EUR" vat_included="no">551000</price>
+<price_on_request>no</price_on_request>
+<property_type>Townhouse</property_type>
+<title>Adel San Roque – new 4-bedroom townhouses from €551,000</title>
+<description>Adel San Roque is a development of 32 four-bedroom townhouses by Arqura Homes, front line to the San Roque Club Old Course (Calle Paseo Mesa del Diente S/N, San Roque Club, San Roque, Cádiz). Homes from €551,000 + VAT (houses 13 and 14, type C: 4 bedrooms, 2.5 bathrooms, 198.54 m² built including common areas, 134.15 m² indoor, plus terraces and 45 m² of open outdoor space). Prices are net and do not include VAT (price list Rev.4, 10.11.2026).
+
+Online video viewings and full purchase support are available.</description>
+<completion_status>off_plan</completion_status>
+<location>
+<country>ES</country>
+<region>Andalusia</region>
+<city>San Roque</city>
+<address>Calle Paseo Mesa del Diente S/N, San Roque Club</address>
+</location>
+<bedrooms>4</bedrooms>
+<living_area unit="sqm">199</living_area>
+<amenities>
+<golf_view>yes</golf_view>
+<terrace>yes</terrace>
+</amenities>
+<media>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/01.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/02.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/03.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/04.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/05.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/06.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/07.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/08.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/09.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/10.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/11.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-ADEL/12.jpg</image_url></image>
+</media>
+<agent_reference>ag-gfc</agent_reference>
+</advert>
+<advert reference="puerto-de-la-duquesa" category="real estate">
+<type>sale</type>
+<price currency="EUR" vat_included="no">450000</price>
+<price_on_request>no</price_on_request>
+<property_type>Apartment</property_type>
+<title>Front-line beach apartment in Puerto de la Duquesa – renovated 2-bed with sea-view terrace</title>
+<description>A front-line beach apartment by the marina of Puerto de la Duquesa (Manilva): fully renovated and sold furnished. 75 m², 2 bedrooms, 1 bathroom and an 18 m² private terrace with sea and marina views.
+
+Online video viewings and full purchase support are available.
+Price negotiable.</description>
+<completion_status>secondary</completion_status>
+<location>
+<country>ES</country>
+<region>Andalusia</region>
+<city>Manilva</city>
+<address>Puerto de la Duquesa</address>
+</location>
+<bedrooms>2</bedrooms>
+<bathrooms>1</bathrooms>
+<living_area unit="sqm">75</living_area>
+<amenities>
+<sea_view>yes</sea_view>
+<beachfront>yes</beachfront>
+<terrace>yes</terrace>
+<renovated>yes</renovated>
+</amenities>
+<media>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843771/01.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843771/02.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843771/03.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843771/04.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843771/05.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843771/06.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843771/07.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843771/08.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843771/09.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843771/10.jpg</image_url></image>
+</media>
+<agent_reference>ag-gfc</agent_reference>
+</advert>
+<advert reference="real-de-la-quinta" category="real estate">
+<type>sale</type>
+<price currency="EUR" vat_included="no">1990000</price>
+<price_on_request>no</price_on_request>
+<property_type>Apartment</property_type>
+<title>Real de La Quinta, Benahavís – 4-bedroom garden-level residence, 245 m² and 122 m² of terraces</title>
+<description>A ground-floor residence in Olivos Phase 3, Real de La Quinta – a gated complex with 24-hour security in the hills of Benahavís, among golf courses, with panoramic views of the mountains and the sea. 367 m² in total: 245 m² of living space and 122 m² of covered terraces.
+
+Online video viewings and full purchase support are available.</description>
+<completion_status>secondary</completion_status>
+<location>
+<country>ES</country>
+<region>Andalusia</region>
+<city>Benahavís</city>
+<address>Real de La Quinta</address>
+</location>
+<bedrooms>4</bedrooms>
+<bathrooms>4</bathrooms>
+<living_area unit="sqm">245</living_area>
+<amenities>
+<sea_view>yes</sea_view>
+<panoramic_scenic_view>yes</panoramic_scenic_view>
+<gated_community>yes</gated_community>
+<terrace>yes</terrace>
+</amenities>
+<media>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/201.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/202.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/203.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/204.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/205.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/206.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/207.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/208.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/209.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/210.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/211.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/212.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/213.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/214.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/215.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/216.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/217.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/218.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/219.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/220.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/221.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/222.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/223.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/224.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/225.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/226.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/227.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/228.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/229.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/230.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/231.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/232.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-3843796/233.jpg</image_url></image>
+</media>
+<agent_reference>ag-gfc</agent_reference>
+</advert>
+<advert reference="GFC-NAYA" category="real estate">
+<type>sale</type>
+<price currency="EUR" vat_included="no">668000</price>
+<price_on_request>no</price_on_request>
+<property_type>Apartment</property_type>
+<title>Naya Residences, Estepona – new 2- and 3-bedroom apartments from €668,000</title>
+<description>Naya Residences is a new-build development in Altaya, Estepona (C. Jazmín 1-3, El Paraíso), next to Guadalmina. 2- and 3-bedroom apartments from €668,000 + VAT (units V3 and V23: 2 bedrooms, 2 bathrooms, about 138.74 m², 32.84 m² terrace, one parking space and one storage room). The dossier describes landscaped gardens, outdoor and indoor pools, a gym, a social club, hammam and sauna, 365-day security, and energy rating A. Prices are net and do not include VAT (price list v4, 20.10.2026).
+
+Online video viewings and full purchase support are available.</description>
+<completion_status>off_plan</completion_status>
+<location>
+<country>ES</country>
+<region>Andalusia</region>
+<city>Estepona</city>
+<address>C. Jazmín 1-3, El Paraíso</address>
+</location>
+<bedrooms>2</bedrooms>
+<bathrooms>2</bathrooms>
+<living_area unit="sqm">139</living_area>
+<amenities>
+<terrace>yes</terrace>
+<pool>yes</pool>
+<indoor_pool>yes</indoor_pool>
+<fitness_center_gym>yes</fitness_center_gym>
+<sauna>yes</sauna>
+<garden>yes</garden>
+</amenities>
+<media>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-NAYA/01.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-NAYA/02.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-NAYA/03.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-NAYA/04.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-NAYA/05.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-NAYA/06.jpg</image_url></image>
+<image><image_url>https://asistentkaviktorie-crypto.github.io/gfc-feeds/images/GFC-NAYA/07.jpg</image_url></image>
+</media>
+<agent_reference>ag-gfc</agent_reference>
+</advert>
+</adverts>
+</jamesedition_feed>
